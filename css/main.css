@@ -43,6 +43,8 @@ body {
   height: 100%;
   display: flex;
   flex-direction: column;
+  font-family: "Barlow",sans-serif;
+  font-weight: 400;
 }
 
 main {
@@ -53,5 +55,121 @@ main {
   width: 100%;
   max-width: 1300px; /* o'zgaruvchan */
   margin-inline: auto;
-  padding-inline: 50px;
+  padding-inline: 2.4rem;
+}
+
+.main {
+  background-color: #0d192c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  width: 100%;
+  max-width: 350px;
+  height: 100%;
+  height: 596px;
+  background-color: #15263f;
+  border-radius: 1.5rem;
+}
+.card__img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2.4rem;
+}
+
+.img__hero {
+  width: 302px;
+  height: 302px;
+  border-radius: 0.8rem;
+}
+.card__hero {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center;   */
+}
+.card__title {
+  font-weight: 600;
+  font-size: 2.2rem;
+  line-height: 125%;
+  color: #ffffff;
+  margin-bottom: 1.6rem;
+}
+
+.card__title:hover{
+  color: #00fff8;
+  cursor: pointer;
+}
+.card__description {
+  font-weight: 300;
+  font-size: 1.8rem;
+  line-height: 145%;
+  color: #8bacd9;
+  width: 302px;
+  height: 52px;
+  margin-bottom:2.4rem;
+}
+.card__time {
+  padding-bottom: 2.4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;                       
+  margin-top: 1.6rem;
+  height: 2rem ;
+  border-bottom: 1px solid #2e405a;
+}
+.eth__image {
+  gap: 0.8rem;
+  display: flex;
+  align-items: center;
+}
+.eth__discription {
+  font-weight: 600;
+  font-size: 1.6rem;
+  line-height: 100%;
+  color: #00fff8;
+}
+
+.time__right {
+display: flex;
+align-items: center;
+}
+
+.time__day {
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 125%;
+  color: #8bacd9;
+  gap: 0.8rem;
+}
+.card__privat {
+  padding-top: 2.4rem;
+  display: flex;
+  align-items: center;
+}
+.card__logo {
+  height: 33px;
+  width: 33px;
+  border-radius: 50%;
+  border-radius: 1px solid #ffffff;
+  margin-right: 1.6rem;
+}
+.card__position {
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 100%;
+  color: #8bacd9;
+  margin-right: 0.8rem;
+}
+.card__name {
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 100%;
+  color: #ffffff;
+}
+
+.card__name:hover{
+  color: #00fff8;
+  cursor: pointer;
 }
